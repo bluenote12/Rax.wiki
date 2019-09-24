@@ -17,7 +17,7 @@
 #----------------------------------------------------------------------------
 # Set important shell variable values...
 #----------------------------------------------------------------------------
-export emailList="olufolajimi.okunlola@agcocorp.com,Daniel.Maar@agcocorp.com,Khurshid.Pervez@agcocorp.com"
+export emailList="rakesh.shukla@agcocorp.com"
 cnt=`ps -ef | grep pmon |grep -v grep | grep $1 | wc -l`
 if [ $cnt -eq 0 ]; then
    echo "The instance $1 is not running!!. Connect to OEM link http://stoaoccav01p.eame.agcocorp.com:7788/em to resolve the issue on $1 instance." | mailx -s "Emergency!!! On Server `hostname -a`, Database Instance $1 Status - DOWN!!!!" "${emailList}"
